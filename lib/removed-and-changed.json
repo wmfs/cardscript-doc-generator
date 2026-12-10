@@ -1,0 +1,18 @@
+[
+  { "item": "`Action.Save`", "instead": "`Action.Submit`, or `Action.Cancel` (offers to save a draft)", "why": "Unused, and its click did nothing", "story": 34967 },
+  { "item": "`Action.ShowCard`", "instead": "`Collapsible`", "why": "Unused, and the app never handled it", "story": 34967 },
+  { "item": "`Action.Stop`", "instead": "`Action.Cancel`", "why": "Unused", "story": 34967 },
+  { "item": "`Action.ClearArraySelection`", "instead": "The built-in \"Clear selection\" on a selectable `List` or `Tree`", "why": "Duplicated it", "story": 34967 },
+  { "item": "`AddressBlock`", "instead": "`AddressSummary` (sc-34728) or `TextBlock`", "why": "Unused", "story": 34967 },
+  { "item": "`Input.Gender`", "instead": "`Input.ChoiceSet`", "why": "Unused; the options belong in data", "story": 34967 },
+  { "item": "`Input.Currency`", "instead": "`Input.Number` with `prefix: \"£\"`", "why": "Unused", "story": 34967 },
+  { "item": "`PhaseBanner`", "instead": "None", "why": "Unused; it belongs to the app, not cards", "story": 34967 },
+  { "item": "`onClick` on actions", "instead": "A named action", "why": "Raw code in cards was a risk", "story": 34967 },
+  { "item": "Per-fact `showIfUndefined`", "instead": "Fact `showWhen` (`\"true\"` always shows it)", "why": "Duplicated it", "story": 34967 },
+  { "item": "List badge `colour`", "instead": "`color`", "why": "One spelling everywhere, as in Adaptive Cards", "story": 34967 },
+  { "item": "`validation.required` as an expression", "instead": "`validation.requiredIf`", "why": "`required` is true or false; an expression was always treated as required", "story": 34747 },
+  { "item": "`selectAction` on AdaptiveCard, Container, ColumnSet, Column and Image", "instead": "An `ActionSet`, or a `List` or `Table` with `clickToLaunch`", "why": "Did nothing; a clickable area with no button is hard to use with a keyboard or screen reader", "story": 34750 },
+  { "item": "Attributes no builder read: actions' `iconUrl`, ActionSet `label`, Container `verticalContentAlignment`, ImageSet `imageSize`, List `title`, Media `altText`, Table `resultLimit`, Input.Text `style`, Input.Toggle `valueOn`/`valueOff`, Input.Time `min`/`max`, Input.DateTime `clearable`, `placeholder` on Date, DateTime and Time", "instead": "Nothing yet: some will be built (see their component stories)", "why": "Removed from the schema because they did nothing. Cards that set them are unaffected", "story": 34750 },
+  { "item": "`spacing`, `separator` and `id` on Separator, ImageSet, TabSet, Tab, List, Table, Tree, Map, Media, Input.Signature, Input.ApiLookup and ActionSet", "instead": "No change needed", "why": "They now work. Cards that already set them may look different", "story": 34750 },
+  { "item": "`Input.Address`", "instead": "Unchanged in cards; the app registers `@wmfs/tymly-address-picker/lib/plugin`", "why": "Tymly-specific elements live in plugin packages", "story": 34960 }
+]
