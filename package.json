@@ -11,8 +11,8 @@
     "jsonfile": "6.2.1",
     "lodash": "4.18.1",
     "upath": "3.0.8",
-    "@wmfs/cardscript-examples": "1.23.1",
-    "@wmfs/cardscript-schema": "1.39.0"
+    "@wmfs/cardscript-examples": "1.24.0",
+    "@wmfs/cardscript-schema": "1.44.0"
   },
   "devDependencies": {
     "chai": "4.5.0",
