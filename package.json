@@ -12,7 +12,7 @@
     "lodash": "4.18.1",
     "upath": "3.0.8",
     "@wmfs/cardscript-examples": "1.24.0",
-    "@wmfs/cardscript-schema": "1.48.0"
+    "@wmfs/cardscript-schema": "1.50.0"
   },
   "devDependencies": {
     "chai": "4.5.0",
