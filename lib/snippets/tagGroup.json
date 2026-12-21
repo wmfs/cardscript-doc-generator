@@ -1,0 +1,7 @@
+{
+  "type": "TagGroup",
+  "tags": [
+    { "text": "Open", "colour": "ok" },
+    { "text": "Overdue", "colour": "danger", "icon": "warning" }
+  ]
+}
