@@ -18,5 +18,9 @@
   { "item": "`style` on `Input.Text`", "instead": "No change needed", "why": "Back, and now works: `tel` and `email` set the keyboard and the format check", "story": 34883 },
   { "item": "`Input.Address`", "instead": "Unchanged in cards; the app registers `@wmfs/tymly-address-picker/lib/plugin`", "why": "Tymly-specific elements live in plugin packages", "story": 34960 },
   { "item": "`Input.ApiLookup`", "instead": "Inputs for the search fields, an `Action.Execute` with `id` and `ctxPaths`, and a `List` or `Table` and `Pagination` with `lookup`", "why": "A container with its own nested data; independent elements now do everything it did, and more", "story": 35263 },
-  { "item": "`Action.ApiLookup`", "instead": "`Action.Execute`, same attributes", "why": "It runs anything on the host, not just lookups; Execute is the Adaptive Cards name", "story": 35263 }
+  { "item": "`Action.ApiLookup`", "instead": "`Action.Execute`, same attributes", "why": "It runs anything on the host, not just lookups; Execute is the Adaptive Cards name", "story": 35263 },
+  { "item": "`theme: \"GDS\"` on `Input.Date`", "instead": "`style: \"boxes\"`", "why": "It changes how the date is entered, not its colours. Also on `Input.DateTime`", "story": 34894 },
+  { "item": "`min` and `max` on `Input.Date` and `Input.DateTime`", "instead": "No change needed, but check the limit is right for cards that can be reopened later", "why": "They only greyed out days in the calendar. Now typed dates and submits are checked too, with the time. `$NOW` is this minute", "story": 34894 },
+  { "item": "`min` and `max` on `Input.Time`, `clearable` on `Input.DateTime`", "instead": "No change needed", "why": "Back, and now work", "story": 34894 },
+  { "item": "Two `Input.Date` fields for a from and a to date", "instead": "`Input.DateRange`, with `startId` and `endId` set to their ids", "why": "One field, so the end can't be before the start. The answers keep their ids. Not for dates with times", "story": 34894 }
 ]

@@ -1,0 +1,9 @@
+{
+  "id": "incidentDates",
+  "type": "Input.DateRange",
+  "title": "Dates",
+  "startId": "startDate",
+  "endId": "endDate",
+  "max": "$TODAY",
+  "clearable": true
+}
